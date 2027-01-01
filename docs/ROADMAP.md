@@ -18,8 +18,8 @@ Targets are proposed until measured. Dates are recommended working windows, not 
 | FP-03 | Dataset discovery and validation | DONE | HDB selection and initial raw CSV structural audit; 248,021 rows/11 fields, fixed hash. Full EDA remains FP-07. |
 | FP-04 | Dataset registration | DONE | Official dataset registration verified; private details omitted. |
 | FP-05 | Project definition | DONE | Final title, case, persona, five task questions, data-derived oracle and proposed targets recorded in the Charter. |
-| FP-06 | Workspace and repository setup | IN PROGRESS | Public repo created; local scaffold and source integrity test; verify remote synchronization and dependencies. |
-| FP-07 | Data preparation and EDA | PLANNED | Load fixed snapshot, validate types/semantic ranges, derive metrics, verify oracle, document missing/duplicate handling and performance. |
+| FP-06 | Workspace and repository setup | DONE | Public repo and frozen snapshot published; clean dependency install, smoke tests and local-to-remote file hash checks passed. |
+| FP-07 | Data preparation and EDA | NEXT | Load fixed snapshot, validate types/semantic ranges, derive metrics, verify oracle, document missing/duplicate handling and performance. |
 | FP-08 | Visual and interaction design | PLANNED | Numbered wireframe, default state, linked interaction map with each task's click path, design rationale and usability walkthrough. |
 | FP-09 | Streamlit development | PLANNED | Functional app with overview, selection-driven coordinated views, explicit denominators, comparison and detail table; local tests. |
 | FP-10 | Testing and deployment | PLANNED | Verify 5 tasks against oracle, usability with real users where feasible, reset/empty states, incognito access, warm load under 5 seconds, public deployment. |
@@ -62,4 +62,4 @@ Coordinate two parallel tracks after shared design: data/metrics/implementation 
 5. Document evidence and limitations; if scope/time is tight, prioritize rubric-essential features over optional maps, animation, predictive models, and decorative effects.
 
 ## Immediate next action
-Complete FP-06 remote synchronization and integrity verification; then proceed to FP-07 data preparation and EDA.
+FP-07: load the immutable snapshot, audit semantic ranges, derive fields, explore distributions, and independently reproduce the five task oracles. No dashboard implementation before FP-08 design.

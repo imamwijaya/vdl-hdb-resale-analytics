@@ -2,7 +2,7 @@
 
 Final project for Advanced Data Visualization (Visualisasi Data Lanjut). The intended user is a resale housing market analyst exploring historical HDB transaction prices by town, flat type, time and remaining lease.
 
-**Status:** FP-06 workspace bootstrap; the analytical dashboard and public Streamlit deployment are not yet complete.
+**Status:** FP-06 workspace bootstrap complete. Next: FP-07 data preparation and EDA. The analytical dashboard and public Streamlit deployment are not yet complete.
 
 ## Reproduce the workspace
 
