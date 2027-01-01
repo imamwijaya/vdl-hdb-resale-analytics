@@ -1,0 +1,13 @@
+const fs=require('fs'),vm=require('vm'),assert=require('assert');
+const h=fs.readFileSync('docs/WIREFRAMES.html','utf8'), js=h.match(/<script>([\s\S]*?)<\/script>/)[1];
+const fields={}; const field=id=>fields[id]??=( {textContent:'',innerHTML:'',clientWidth:570,clientHeight:245,getContext(){return new Proxy({}, {get:()=>()=>{},set:()=>true});} } );
+const buttons=[0,1,2,3].map(state=>({dataset:{state:String(state)},setAttribute(k,v){this[k]=v},addEventListener(){}}));
+const sandbox={console,document:{getElementById:field,querySelectorAll:()=>buttons},window:{devicePixelRatio:1,addEventListener(){}},requestAnimationFrame:fn=>fn()};
+vm.createContext(sandbox);vm.runInContext(js,sandbox);
+const check=(state,expected)=>{vm.runInContext('render('+state+')',sandbox);let all=Object.values(fields).map(x=>x.textContent+' '+x.innerHTML).join('\n'); for(const x of expected)assert(all.toLowerCase().includes(x.toLowerCase()),state+' missing '+x);assert(buttons[state]['aria-pressed']==='true');console.log('PASS W0'+(state+1)+': '+expected.join(' | '));};
+check(0,['12,305.63','6,634.41','6,612.90','-0.32%','11,316']);
+check(1,['2,100.48','8,666.67','6,261.68','+38.41%','950','1,980']);
+check(2,['1A','CANTONMENT RD','1,588,000','88 observed rows']);
+check(3,['No towns meet n ≥ 30','No records for the selected focus','No transactions in this focus','denominator 0']);
+check(0,['12,305.63','-0.32%','11,316']);
+console.log('Static renderer/DOM-stub state checks passed; no real browser, no layout/interaction/UX result.');

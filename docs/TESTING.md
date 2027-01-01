@@ -25,3 +25,8 @@
 - `pip check`: PASS.
 - Three local load/prepare runs including raw verification: 2.360 / 2.116 / 2.201 s (median 2.201 s); deep dataframe memory 71.95 MiB. Prepared parquet 5,703,272 bytes. This is not a measured user-task time, final app performance, or Streamlit Cloud warm-load test.
 - See [EDA report](EDA_REPORT.md) and [JSON evidence](EDA_SUMMARY.json) for all data quality findings, actual oracles and scope limitations. FP-08 is next; no change to app.py, the five questions, or raw snapshot in this phase.
+
+## FP-08 — audit and design proposal (1 January 2027 WIB)
+- Prior FP-07 commit 99beed8edc8ebe13e7f2d24656c2774786a0bb9b; 23 tracked file blobs independently matched workspace before work. Original guideline rechecked; snapshot verification, dependency integrity and all 13 automated tests passed again (6.091 s test runtime). No raw/data/metrics/oracle changes.
+- Created [design specification](INTERACTION_DESIGN.md), standalone [wireframes](WIREFRAMES.html), deterministic data refresh script and static state test. W01, W02, W03, W04 plus return to W01: **PASS** with DOM-stub JavaScript checks verifying exact numerical texts, empty scope messages and active preview state. This is not a headless-browser rendering test.
+- Actual visual review of browser layout/responsiveness: **PENDING**. Local Chromium launcher failed (missing browser executable), so no screenshot or visual QA pass claimed. Real app controls, selected-mark coordination, task completion/timing, usability, incognito and repeat-load are **NOT TESTED**; app remains the placeholder. Review design before FP-09.

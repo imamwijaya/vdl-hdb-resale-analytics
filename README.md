@@ -2,7 +2,7 @@
 
 Final project for Advanced Data Visualization (Visualisasi Data Lanjut). The intended user is a resale housing market analyst exploring historical HDB transaction prices by town, flat type, time and remaining lease.
 
-**Status:** FP-07 data preparation and EDA complete. Next: FP-08 visual and interaction design. The analytical dashboard and public Streamlit deployment are not yet complete.
+**Status:** FP-07 verified complete; FP-08 design proposal ready for review. Browser visual review and design approval pending; FP-09 implementation begins after approval. The analytical dashboard and public Streamlit deployment are not yet complete.
 
 ## Reproduce the workspace
 
@@ -32,5 +32,7 @@ The frozen HDB dataset is a gzip-compressed, lossless CSV snapshot from data.gov
 - [Testing record](docs/TESTING.md)
 - [FP-07 data preparation and EDA report](docs/EDA_REPORT.md)
 - [Machine-readable EDA evidence](docs/EDA_SUMMARY.json)
+- [FP-08 interaction design and task mapping](docs/INTERACTION_DESIGN.md)
+- [FP-08 data-backed wireframe preview](docs/WIREFRAMES.html) (download HTML and open locally; not final app)
 
 The project uses Streamlit, pandas and Plotly; direct dependencies are pinned for the initial setup. A clean Python 3.12 environment passed dependency installation and a bootstrap AppTest. The resolved environment is recorded in requirements-lock.txt. FP-07 revalidated the five task oracles independently with 13 automated tests. Deployment compatibility remains to be verified. Private student identification and course material are not included in the public repo.
