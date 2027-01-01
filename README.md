@@ -2,7 +2,7 @@
 
 Final project for Advanced Data Visualization (Visualisasi Data Lanjut). The intended user is a resale housing market analyst exploring historical HDB transaction prices by town, flat type, time and remaining lease.
 
-**Status:** FP-06 workspace bootstrap complete. Next: FP-07 data preparation and EDA. The analytical dashboard and public Streamlit deployment are not yet complete.
+**Status:** FP-07 data preparation and EDA complete. Next: FP-08 visual and interaction design. The analytical dashboard and public Streamlit deployment are not yet complete.
 
 ## Reproduce the workspace
 
@@ -13,11 +13,12 @@ python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
 python -m src.snapshot
+python -m src.eda --charts --write-prepared
 python -m unittest discover -s tests -v
 streamlit run app.py
 ```
 
-On Windows PowerShell activate with `.venv\Scripts\Activate.ps1`. The app is currently a placeholder, not a completed dashboard. The snapshot smoke test uses the Python standard library, without Streamlit dependencies. For exact resolved dependency versions from the tested Linux/Python 3.12 environment, use requirements-lock.txt on a compatible platform.
+On Windows PowerShell activate with `.venv\Scripts\Activate.ps1`. The app is currently a placeholder, not a completed dashboard. The snapshot smoke test alone uses the Python standard library; the full FP-07 tests require the dependencies above. The optional HTML charts and processed parquet are reproducible, ignored local outputs in data/processed/. For exact resolved dependency versions from the tested Linux/Python 3.12 environment, use requirements-lock.txt on a compatible platform.
 
 ## Data and traceability
 
@@ -29,5 +30,7 @@ The frozen HDB dataset is a gzip-compressed, lossless CSV snapshot from data.gov
 - [Roadmap and acceptance gates](docs/ROADMAP.md)
 - [Design decisions](docs/DESIGN_DECISIONS.md)
 - [Testing record](docs/TESTING.md)
+- [FP-07 data preparation and EDA report](docs/EDA_REPORT.md)
+- [Machine-readable EDA evidence](docs/EDA_SUMMARY.json)
 
-The project uses Streamlit, pandas and Plotly; direct dependencies are pinned for the initial setup. A clean Python 3.12 environment passed dependency installation and a bootstrap AppTest. The resolved environment is recorded in requirements-lock.txt; deployment compatibility remains to be verified. Private student identification and course material are not included in the public repo.
+The project uses Streamlit, pandas and Plotly; direct dependencies are pinned for the initial setup. A clean Python 3.12 environment passed dependency installation and a bootstrap AppTest. The resolved environment is recorded in requirements-lock.txt. FP-07 revalidated the five task oracles independently with 13 automated tests. Deployment compatibility remains to be verified. Private student identification and course material are not included in the public repo.

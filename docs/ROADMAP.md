@@ -1,5 +1,5 @@
 # MASTER ROADMAP — VDL HDB Final Project
-Version 1.1 (public workspace edition) | 1 January 2027 (WIB)
+Version 1.2 (FP-07 completed) | 1 January 2027 (WIB)
 Team: Two students (identifiers omitted).
 Final deadline: 3 January 2027, 23:59 WIB
 Proposed internal deadline: 3 January 2027, 21:00 WIB (buffer)
@@ -19,8 +19,8 @@ Targets are proposed until measured. Dates are recommended working windows, not 
 | FP-04 | Dataset registration | DONE | Official dataset registration verified; private details omitted. |
 | FP-05 | Project definition | DONE | Final title, case, persona, five task questions, data-derived oracle and proposed targets recorded in the Charter. |
 | FP-06 | Workspace and repository setup | DONE | Public repo and frozen snapshot published; clean dependency install, smoke tests and local-to-remote file hash checks passed. |
-| FP-07 | Data preparation and EDA | NEXT | Load fixed snapshot, validate types/semantic ranges, derive metrics, verify oracle, document missing/duplicate handling and performance. |
-| FP-08 | Visual and interaction design | PLANNED | Numbered wireframe, default state, linked interaction map with each task's click path, design rationale and usability walkthrough. |
+| FP-07 | Data preparation and EDA | DONE | 248,021 records retained, 24 columns prepared; data quality audit, reproducible EDA, five independent task oracles and 13 automated tests passed. |
+| FP-08 | Visual and interaction design | NEXT | Numbered wireframe, default state, linked interaction map with each task's click path, design rationale and usability walkthrough. |
 | FP-09 | Streamlit development | PLANNED | Functional app with overview, selection-driven coordinated views, explicit denominators, comparison and detail table; local tests. |
 | FP-10 | Testing and deployment | PLANNED | Verify 5 tasks against oracle, usability with real users where feasible, reset/empty states, incognito access, warm load under 5 seconds, public deployment. |
 | FP-11 | Report and presentation | PLANNED | Six-page maximum PDF using lecturer template; rehearse 8-minute live demo + 4-minute Q&A with both members. |
@@ -62,4 +62,4 @@ Coordinate two parallel tracks after shared design: data/metrics/implementation 
 5. Document evidence and limitations; if scope/time is tight, prioritize rubric-essential features over optional maps, animation, predictive models, and decorative effects.
 
 ## Immediate next action
-FP-07: load the immutable snapshot, audit semantic ranges, derive fields, explore distributions, and independently reproduce the five task oracles. No dashboard implementation before FP-08 design.
+FP-08: create numbered wireframes, define meaningful initial state and linked interactions, map all five task action paths and explain visualization encodings, normalized share denominator, missingness and empty states. Use docs/EDA_REPORT.md and the charter as evidence. No dashboard implementation before design approval.
