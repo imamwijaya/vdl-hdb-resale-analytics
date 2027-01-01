@@ -1,0 +1,20 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.coverage
+# Local secrets and private academic documents
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+private/
+private-inputs/
+*.docx
+.DS_Store
+# Derived working files; only the immutable compressed raw data is tracked
+data/processed/
+data/*.csv
